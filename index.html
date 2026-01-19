@@ -80,7 +80,9 @@
         </div>
 
         <h2>1. Data Collection</h2>
-        <p>Alarm Clock collects the following data that you manually enter:</p>
+        <p>Alarm Clock collects the following data:</p>
+        
+        <h3>Data You Manually Enter (Stored Locally):</h3>
         <ul>
             <li><strong>Alarm Data:</strong> Alarm times, repeat days, labels, sound preferences, snooze settings, and alarm status (enabled/disabled)</li>
             <li><strong>Settings:</strong> Your app preferences (default sounds, snooze duration, notification preferences, etc.)</li>
@@ -88,14 +90,30 @@
             <li><strong>Timer Data:</strong> Timer presets and countdown settings (stored locally)</li>
             <li><strong>Sleep Data:</strong> Bedtime and wake time preferences (stored locally)</li>
         </ul>
+
+        <h3>Data Collected by Third-Party Services:</h3>
+        <p><strong>RevenueCat (Subscription Management):</strong></p>
+        <ul>
+            <li><strong>User ID:</strong> RevenueCat collects user identifiers (Apple App Store receipt) for subscription management and verification. This data is linked to your Apple ID and is used solely for App Functionality (managing your PRO subscription).</li>
+            <li><strong>Device ID:</strong> RevenueCat collects device identifiers for Restore Purchases functionality. This data is linked to your user identity (Apple ID) when restoring purchases and is used solely for App Functionality (restore purchases).</li>
+            <li><strong>Purpose:</strong> Both User ID and Device ID are used ONLY for App Functionality (subscription management and restore purchases).</li>
+            <li><strong>Not Used For:</strong> RevenueCat does NOT use this data for tracking, advertising, analytics, or any other purposes.</li>
+            <li><strong>Data Sharing:</strong> This data is shared with RevenueCat (third-party partner) for subscription management only.</li>
+            <li><strong>Linked to User Identity:</strong> Yes, both User ID and Device ID are linked to your user identity (Apple ID).</li>
+            <li><strong>Used for Tracking:</strong> No, this data is NOT used for tracking purposes.</li>
+        </ul>
+
         <p><strong>We do NOT collect:</strong></p>
         <ul>
             <li>Location data</li>
-            <li>Device identifiers</li>
             <li>Usage analytics</li>
             <li>Advertising identifiers</li>
-            <li>Any automatic data collection</li>
-            <li>Payment information (handled by Apple)</li>
+            <li>Contact information</li>
+            <li>Health or fitness data</li>
+            <li>Financial information (payment processing is handled entirely by Apple)</li>
+            <li>User content (alarm data is stored locally, not collected)</li>
+            <li>Browsing or search history</li>
+            <li>Sensitive information</li>
         </ul>
 
         <h2>2. Data Storage</h2>
@@ -160,7 +178,18 @@
         <h2>7. Third-Party Services</h2>
         <p>Alarm Clock uses the following third-party services:</p>
         <ul>
-            <li><strong>Apple In-App Purchase (via RevenueCat):</strong> For PRO subscription management. RevenueCat handles subscription verification, but we do not receive payment information. Payment processing is handled entirely by Apple.</li>
+            <li><strong>RevenueCat (Subscription Management):</strong> 
+                <ul>
+                    <li>RevenueCat is a third-party service that handles PRO subscription management and verification.</li>
+                    <li><strong>Data Collected:</strong> User ID (Apple App Store receipt) and Device ID (for Restore Purchases).</li>
+                    <li><strong>Purpose:</strong> App Functionality (subscription management and restore purchases only).</li>
+                    <li><strong>Data Usage:</strong> RevenueCat uses this data ONLY for subscription verification and restore purchases. NOT used for tracking, advertising, or analytics.</li>
+                    <li><strong>Data Linked to User:</strong> Yes, both User ID and Device ID are linked to your Apple ID.</li>
+                    <li><strong>Used for Tracking:</strong> No, this data is NOT used for tracking purposes.</li>
+                    <li><strong>Privacy Policy:</strong> <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></li>
+                </ul>
+            </li>
+            <li><strong>Apple In-App Purchase:</strong> Payment processing is handled entirely by Apple. We do not receive or store payment information.</li>
             <li><strong>Local Storage:</strong> Hive database on your device</li>
             <li><strong>Local Notifications:</strong> iOS/Android local notification system (no external services)</li>
             <li><strong>File Picker:</strong> For importing custom alarm tones (PRO feature). Files are stored locally and never transmitted.</li>
@@ -170,17 +199,18 @@
             <li>Analytics services</li>
             <li>Advertising services</li>
             <li>Crash reporting services</li>
-            <li>Any data collection services</li>
+            <li>Any other data collection services</li>
         </ul>
 
         <h2>8. Subscription Data</h2>
         <p>If you subscribe to PRO:</p>
         <ul>
             <li>Subscription status is verified through RevenueCat and Apple's servers</li>
-            <li>We do not store payment information</li>
+            <li>We do not store payment information (handled entirely by Apple)</li>
             <li>Subscription status is cached locally for offline access</li>
             <li>You can restore your subscription on other devices through Apple's restore purchases feature</li>
             <li>Subscription data is managed by Apple and RevenueCat according to their privacy policies</li>
+            <li><strong>Data Collection:</strong> RevenueCat collects User ID (Apple App Store receipt) and Device ID for subscription management and restore purchases functionality. This data is linked to your Apple ID and is used ONLY for App Functionality (not for tracking or advertising).</li>
         </ul>
 
         <h2>9. Changes to This Privacy Policy</h2>
